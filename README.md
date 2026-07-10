@@ -23,3 +23,4 @@ document.getElementById("nombre").innerHTML=panier;
 
 </body>
 </html>
+</script>
